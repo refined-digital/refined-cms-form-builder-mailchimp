@@ -2,11 +2,9 @@
   "name": "refineddigital/cms-form-builder-mailchimp",
   "description": "Mailchimp integration for Form Builder",
   "require": {
-    "php": "^8.2",
-    "refineddigital/cms": "^1.22|dev-master",
-    "refineddigital/cms-form-builder": "^1.10|dev-master",
-    "spatie/laravel-newsletter": "^5.2",
-    "drewm/mailchimp-api": "^2.5"
+    "php": "^8.4",
+    "refineddigital/cms": "^1.36|dev-master",
+    "refineddigital/cms-form-builder": "^1.13|dev-master"
   },
   "license": "MIT",
   "authors": [
@@ -25,8 +23,7 @@
       "providers": [
         "RefinedDigital\\Mailchimp\\Module\\Providers\\FormBuilderMailchimpServiceProvider"
       ],
-      "aliases": {
-      }
+      "aliases": {}
     }
   }
 }
